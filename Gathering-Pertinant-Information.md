@@ -17,6 +17,15 @@ be executed are modulated at master robot using Amplitude Shift Keying. A four b
 the master robot which later is decoded by each slave robot. Motors connected to each robot react according to the
 inputs given to their H-bridge driver circuits. 
 
+
+| SL. No. | Electronic Components | Mechanical Components | Mechanism | Links | 
+|---------|-----------------------|-----------------------|-----------|-------|
+| 1 |  Arduino | - | Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online| https://www.arduino.cc/en/Guide/Introduction#:~:text=Arduino%20is%20an%20open%2Dsource,an%20LED%2C%20publishing%20something%20online. |
+| 2 |  Bluetooth module | - | Bluetooth serial modules allow all serial enabled devices to communicate with each other using Bluetooth | https://www.electronicwings.com/sensors-modules/bluetooth-module-hc-05- |
+| 3 |  RF module | - | An RF module (short for radio-frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices.| https://en.wikipedia.org/wiki/RF_module#:~:text=An%20RF%20module%20(short%20for,communicate%20with%20another%20device%20wirelessly.| 
+| 4 |   motor driver | Motor drivers acts as an interface between the motors and the control circuits. | https://sproboticworks.com/blog/choosing-the-right-motor-driver#:~:text=Motor%20drivers%20acts%20as%20an,that%20can%20drive%20a%20motor. | 
+
+
 ### Explanation
 EXPLAINATION OF MASTER:
 Power supply is given to the Arduino, the Bluetooth module, the RF module and the motor driver. The
