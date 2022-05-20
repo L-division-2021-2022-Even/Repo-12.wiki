@@ -2,7 +2,7 @@
 <html>
 <body>
 
-
+## Question And Answer 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | why do you need master and slave robot? | Need for drawing and sketching with the replica of same. |   | yes |  
