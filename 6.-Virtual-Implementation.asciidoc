@@ -1,5 +1,12 @@
 ## VIRTUAL IMPLEMENTATION RESPONSIBILITIES
 
+| SL. No. | Subsystem | Responsibility | 
+|---------|------|----------|
+| 1 | Drawing | Sohan and Prajwal | 
+| 2 | Replicating | Shivam and Shubham |
+| 3 | Indication | Sohan and Prajwal | 
+
+
 ## 6.1 3D Model
 
 ## 6.2 Circuit Diagram
