@@ -1,1 +1,6 @@
 # 6.1 3D Model
+# 6.2 Circuit Diagram
+# 6.3 Flow Chart
+# 6.4 Bill Of Materials(BOM)
+# 6.5 3D Model
+
